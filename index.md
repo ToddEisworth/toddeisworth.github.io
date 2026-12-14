@@ -16,6 +16,8 @@ Professor of Mathematics at Ohio University.
 
 ## Preprints
 
+- [12-13-26 Linearly Lindelof Dowker Space](Linearly_Lindelof.pdf)
+
 - [11-12-26 Covering numbers and pcf theory](coveringpcf.pdf)
 - [11-12-26 Normality in generalized Rudin spaces (with Menachem Kojman)](nonnormalrudinspaces.pdf)
 
